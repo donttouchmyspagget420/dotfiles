@@ -1,0 +1,104 @@
+{
+  "layer": "top",
+  "position": "top",
+  "margin-bottom": 0,
+  "spacing" : 0,
+  "modules-left": [
+  "hyprland/workspaces",
+  "hyprland/language",
+  ],
+
+  "modules-center": ["custom/weather","clock"],
+
+  "modules-right": [
+    "bluetooth",
+    "network",
+    "pulseaudio", 
+    "backlight",
+    "battery",
+  ],
+
+  "hyprland/workspaces": {
+    "format": "{name}: {icon}",
+    "format-icons": {
+      "active": "",
+      "default": ""
+    }
+  },
+
+  "bluetooth": {
+    "format": "󰂲",
+    "format-on": "{icon}",
+    "format-off": "{icon}", 
+    "format-connected":"{icon}",
+    "format-icons":{
+        "on":"󰂯",
+        "off": "󰂲",
+        "connected": "󰂱",
+        },
+    "on-click": "blueman-manager",
+    "tooltip-format-connected":"{device_enumerate}"
+  },
+  "hyprland/language": {
+    "format-en": "English (us)",
+    "format-es": "Español (es)",
+    "format-kk": "Қазақ Тілі (kz)"
+  },
+
+
+  "clock": {
+    "timezone": "America/Buenos_Aires",
+    "format": "{:%H:%M  -  %A, %d}",
+    "interval": 60,
+    "tooltip":false
+  },
+
+  "network": {
+    "format-wifi": "󰤢",
+    "format-ethernet": "󰈀 ",
+    "format-disconnected": "󰤠 ",
+    "interval": 5,
+    "tooltip-format": "{essid} ({signalStrength}%)",
+    "on-click": "nm-connection-editor"
+
+ },
+
+  "backlight": {
+        "format": "{icon}  {percent}%",
+        "format-icons": ["","󰃜", "󰃛", "󰃞","󰃝","󰃟","󰃠"],
+        "tooltip": false
+  },
+  
+  "pulseaudio": {
+    "format": "{icon}  {volume}%",
+    "format-muted": "",
+    "format-icons": {
+      "default": ["", "", " "]
+    },
+    "on-click": "pavucontrol"
+  },
+
+  "battery": {
+        "interval":2,
+        "states": {
+            "full" : 100, 
+            "normal": 80,
+            "warning": 30,
+        },
+        "format": "{icon}  {capacity}%",
+        "format-full": "{icon}  {capacity}%",
+        "format-charging": " {capacity}%",
+        "format-plugged": " {capacity}%",
+        "format-alt": "{icon} {time}",
+        "format-icons": ["", "", "", "", ""]
+  },
+
+  "custom/weather": {
+        "interval":60,
+        "exec":"python $HOME/Workplace/python/weather/weather.py",
+        "format":"{text} °C",
+        "tooltip":false,
+        "on-click":"fish -c 'weather'"
+  },
+  
+}
