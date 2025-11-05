@@ -95,7 +95,7 @@
 
   "custom/weather": {
         "interval":60,
-        "exec":"python $HOME/Workplace/python/weather/weather.py",
+        "exec":"python $HOME/.config/waybar/weather/weather.py",
         "format":"{text} °C",
         "tooltip":false,
         "on-click":"fish -c 'weather'"
