@@ -1,6 +1,9 @@
 function gparted
      sudo WAYLAND_DISPLAY=$WAYLAND_DISPLAY XDG_RUNTIME_DIR=$XDG_RUNTIME_DIR gparted
 end
+function lightdm-gtk-greeter-settings
+	sudo WAYLAND_DISPLAY=$WAYLAND_DISPLAY XDG_RUNTIME_DIR=$XDG_RUNTIME_DIR lightdm-gtk-greeter-settings
+end
 function todo
     cd ~/Workplace/cpp/todo_cli && ls && ./todo
     cd - 

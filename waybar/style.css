@@ -67,6 +67,24 @@
   color: #c6d0f5;
 }
 
+#cpu{
+  color: #c6d0f5;
+}
+#cpu.warning{
+  color: #ffff1a;
+}
+#cpu.critical{
+  color: #e78284;
+}
+#memory{
+  color: #c6d0f5;
+}
+#memory.warning{
+  color: #ffff1a;
+}
+#memory.critical{
+  color: #e78284;
+}
 /* --- Center Module (Individual, Fully Rounded Block - With Simple Hover) --- */
 #clock,
 #custom-weather {
@@ -85,7 +103,10 @@
 #pulseaudio,
 #backlight,
 #network,
-#battery {
+#battery,
+#cpu,
+#memory,
+#language{
   padding: 0.3rem 0.7rem;
   margin: 5px 0px;
   border-radius: 0;
@@ -100,6 +121,8 @@
 #backlight:hover,
 #network:hover,
 #custom-weather:hover,
+#cpu:hover,
+#memory:hover,
 #battery:hover {
   background-color: rgb(41, 42, 53);
 }

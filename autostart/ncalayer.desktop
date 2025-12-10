@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=NCALayer
+Name[ru]=NCALayer
+GenericName=Layer for KNCA
+GenericName[ru]=NCALayer
+Comment=NCALayer
+Comment[ru]=Приложение для работы с ЭЦП
+Type=Application
+Terminal=false
+Icon=ncalayer
+Categories=Network;RemoteAccess
+Exec="/home/dont/NCALayer//ncalayer.sh" --run

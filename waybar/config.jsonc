@@ -5,7 +5,10 @@
   "spacing" : 0,
   "modules-left": [
   "hyprland/workspaces",
+  "cpu",
+  "memory",
   "hyprland/language",
+  "custom/gpu"
   ],
 
   "modules-center": ["custom/weather","clock"],
@@ -15,7 +18,7 @@
     "network",
     "pulseaudio", 
     "backlight",
-    "battery",
+    "battery"
   ],
 
   "hyprland/workspaces": {
@@ -34,7 +37,7 @@
     "format-icons":{
         "on":"󰂯",
         "off": "󰂲",
-        "connected": "󰂱",
+        "connected": "󰂱"
         },
     "on-click": "blueman-manager",
     "tooltip-format-connected":"{device_enumerate}"
@@ -83,7 +86,7 @@
         "states": {
             "full" : 100, 
             "normal": 80,
-            "warning": 30,
+            "warning": 30
         },
         "format": "{icon}  {capacity}%",
         "format-full": "{icon}  {capacity}%",
@@ -100,5 +103,41 @@
         "tooltip":false,
         "on-click":"fish -c 'weather'"
   },
-  
+
+  "cpu": {
+    "interval" : 20,
+    "format": "󰍛 {usage}%",
+	  "format-warning": "󰀨 {usage}%",
+	  "format-critical": "󰀨 {usage}%", 
+    "states": {
+			"warning": 70,
+			"critical": 85
+		},
+    "min-length" : 6,
+    "max-length" : 6,
+    "on-click": "ghostty -e btop"
+  },
+
+  "memory": {
+    "interval": 10,
+		"format": "󰘚 {percentage}%",
+		"format-warning": "󰀧 {percentage}%",
+	  "states": {
+			"warning": 70,
+			"critical": 85
+		},
+    "min-length" : 6,
+    "max-length" : 6,
+    "format-critical": "󰀧 {percentage}%",
+    "tooltip-format": "RAM Usage: {used:0.2f} GiB / {total:0.2f} GiB",
+    "on-click": "ghostty -e btop"
+  },
+
+  "custom/gpu": {
+    "format": "{} {icon}",
+    "exec": "gpu-usage-waybar",
+    "return-type": "json",
+    "format-icons": "󰾲",
+    "on-click": "ghostty -e btop"
+  }
 }
