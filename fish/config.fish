@@ -12,3 +12,6 @@ function weather
     cd ~/Workplace/python/weather_app/ & python tiempo.py disown;exit
     cd -
 end
+function eww
+    ~/eww/target/release/eww $argv
+end

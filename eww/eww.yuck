@@ -1,0 +1,20 @@
+(defpoll bind :interval "100000s"
+  :initial "bruh"
+  `cd ~/.config/hypr/scripts/ && ./keybinds`
+)
+
+(defwidget layout [] 
+ (box
+  :class "layout"
+  :orientation "v"
+  :space-evenly true
+  bind
+  )
+)
+
+(defwindow app
+  :monitor 0
+  :exclusive false
+  :focusable false
+  (layout)
+)

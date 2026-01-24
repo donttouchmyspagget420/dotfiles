@@ -97,7 +97,7 @@
   },
 
   "custom/weather": {
-        "interval":60,
+        "interval":120,
         "exec":"python $HOME/.config/waybar/weather/weather.py",
         "format":"{text} °C",
         "tooltip":false,
