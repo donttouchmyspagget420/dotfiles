@@ -50,7 +50,7 @@
 
 
   "clock": {
-    "timezone": "America/Buenos_Aires",
+    "timezone": "Asia/Almaty",
     "format": "{:%H:%M  -  %A, %d}",
     "interval": 60,
     "tooltip":false
@@ -62,7 +62,7 @@
     "format-disconnected": "󰤠 ",
     "interval": 5,
     "tooltip-format": "{essid} ({signalStrength}%)",
-    "on-click": "nm-connection-editor"
+    "on-click": "connex"
 
  },
 

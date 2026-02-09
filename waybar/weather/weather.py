@@ -1,6 +1,6 @@
 import requests
 
-city_name = "Buenos Aires"
+city_name = "Astana"
 
 api_key = '5c820c8ac114850fd437e4e7c1e5d50c'
 url = f'https://api.openweathermap.org/data/2.5/weather?q={city_name}&appid={api_key}'
