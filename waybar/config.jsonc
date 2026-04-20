@@ -8,7 +8,6 @@
   "cpu",
   "memory",
   "hyprland/language",
-  "custom/gpu"
   ],
 
   "modules-center": ["custom/weather","clock"],
@@ -82,7 +81,7 @@
   },
 
   "battery": {
-        "interval":2,
+        "interval":20,
         "states": {
             "full" : 100, 
             "normal": 80,
@@ -132,12 +131,4 @@
     "tooltip-format": "RAM Usage: {used:0.2f} GiB / {total:0.2f} GiB",
     "on-click": "ghostty -e btop"
   },
-
-  "custom/gpu": {
-    "format": "{} {icon}",
-    "exec": "gpu-usage-waybar",
-    "return-type": "json",
-    "format-icons": "󰾲",
-    "on-click": "ghostty -e btop"
-  }
 }

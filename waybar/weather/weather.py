@@ -7,7 +7,7 @@ url = f'https://api.openweathermap.org/data/2.5/weather?q={city_name}&appid={api
 response = requests.get(url)
 data = response.json()
 if data['cod'] == 200:
-        temperature_k = data["main"]["temp"]
+        temperature_k = data["main"]["feels_like"]
         temperature_c = temperature_k - 273.15
         weather_id = data["weather"][0]["id"]
 else:

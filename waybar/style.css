@@ -1,6 +1,6 @@
 /* --- Global Styles --- */
 * {
-  font-family: 'SF Pro Text', 'Inter', 'Segoe UI, NotoSans Nerd Font', sans-serif;
+  font-family: 'SF Pro Text', 'Inter', 'Segoe UI', 'NotoSans Nerd Font', 'Font Awesome 6 Free' ,sans-serif ;
   font-size: 13px;
   min-height: 0;
   padding-right: 0px;
@@ -175,7 +175,7 @@
 }
 
 #battery {
-  color: #99d1db;
+  color: #c6d0f5;
 }
 
 #battery.charging {
@@ -187,7 +187,7 @@
 }
 
 #battery.normal:not(.charging) {
-  color: #99d1db;
+  color: #c6d0f5;
 }
 
 #battery.full:not(.charging) {

@@ -1,0 +1,11 @@
+<application>
+  <component name="DimensionService">
+    <size key="GridCell.Tab.0.left.0.0.1920.1080" width="1838" height="296" />
+    <size key="GridCell.Tab.0.center.0.0.1920.1080" width="1838" height="296" />
+    <size key="GridCell.Tab.0.right.0.0.1920.1080" width="1838" height="296" />
+    <size key="GridCell.Tab.0.bottom.0.0.1920.1080" width="1838" height="296" />
+  </component>
+  <component name="WindowManager">
+    <frame x="260" y="40" width="1920" height="1040" extendedState="6" />
+  </component>
+</application>
