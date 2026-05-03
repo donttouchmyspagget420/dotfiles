@@ -3,7 +3,7 @@
     <jdk version="2">
       <name value="26" />
       <type value="JavaSDK" />
-      <version value="Java 26.0.2" />
+      <version value="Java 26.0.1" />
       <homePath value="/usr/lib/jvm/default" />
       <roots>
         <annotationsPath>
@@ -87,6 +87,26 @@
           <root type="composite">
             <root url="https://docs.oracle.com/en/java/javase/26/docs/api/" type="simple" />
           </root>
+        </javadocPath>
+        <sourcePath>
+          <root type="composite" />
+        </sourcePath>
+      </roots>
+    </jdk>
+    <jdk version="2">
+      <name value="21" />
+      <type value="JavaSDK" />
+      <version value="Java 21.0.10" />
+      <homePath value="/usr/lib/jvm/java-21-openjdk" />
+      <roots>
+        <annotationsPath>
+          <root type="composite" />
+        </annotationsPath>
+        <classPath>
+          <root type="composite" />
+        </classPath>
+        <javadocPath>
+          <root type="composite" />
         </javadocPath>
         <sourcePath>
           <root type="composite" />

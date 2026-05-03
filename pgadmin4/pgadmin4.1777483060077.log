@@ -1,0 +1,58 @@
+pgAdmin Runtime Environment
+--------------------------------------------------------
+Python Path: "/usr/pgadmin4/venv/bin/python3"
+Runtime Config File: "/home/dont/.config/pgadmin4/config.json"
+Webapp Path: "/usr/pgadmin4/web/pgAdmin4.py"
+pgAdmin Command: "/usr/pgadmin4/venv/bin/python3 -s /usr/pgadmin4/web/pgAdmin4.py"
+Environment: 
+  - SHELL: /bin/fish
+  - HYPRLAND_CMD: Hyprland --watchdog-fd 4
+  - XDG_BACKEND: wayland
+  - MEMORY_PRESSURE_WRITE: c29tZSAyMDAwMDAgMjAwMDAwMAA=
+  - HL_INITIAL_WORKSPACE_TOKEN: 894972aa-125e-487e-b33d-d3fb401a7808
+  - XCURSOR_SIZE: 24
+  - XDG_SEAT: seat0
+  - PWD: /home/dont
+  - LOGNAME: dont
+  - XDG_SESSION_DESKTOP: Hyprland
+  - XDG_SESSION_TYPE: wayland
+  - SYSTEMD_EXEC_PID: 1067
+  - MOTD_SHOWN: pam
+  - HOME: /home/dont
+  - LANG: en_US.UTF-8
+  - _JAVA_AWT_WM_NONREPARENTING: 1
+  - XDG_CURRENT_DESKTOP: Hyprland
+  - MEMORY_PRESSURE_WATCH: /sys/fs/cgroup/system.slice/system-ly.slice/ly@tty2.service/memory.pressure
+  - WAYLAND_DISPLAY: wayland-1
+  - INVOCATION_ID: d29fee63a9b8428fa9e2cb1638771c00
+  - XDG_SESSION_CLASS: user
+  - TERM: linux
+  - USER: dont
+  - HYPRLAND_INSTANCE_SIGNATURE: 521ece463c4a9d3d128670688a34756805a4328f_1777467607_1898915203
+  - DISPLAY: :0
+  - SHLVL: 1
+  - MOZ_ENABLE_WAYLAND: 1
+  - XDG_VTNR: 2
+  - XDG_SESSION_ID: c1
+  - XDG_RUNTIME_DIR: /run/user/1000
+  - DEBUGINFOD_URLS: https://debuginfod.archlinux.org
+  - XDG_DATA_DIRS: /home/dont/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/
+  - PATH: /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin
+  - DBUS_SESSION_BUS_ADDRESS: unix:path=/run/user/1000/bus
+  - MAIL: /var/spool/mail/dont
+  - HYPRCURSOR_SIZE: 24
+  - _: /usr/sbin/wofi
+  - GIO_LAUNCHED_DESKTOP_FILE: /usr/share//applications/pgadmin4.desktop
+  - GIO_LAUNCHED_DESKTOP_FILE_PID: 27206
+  - CHROME_DESKTOP: pgadmin4.desktop
+  - ELECTRON_ENABLE_SECURITY_WARNINGS: false
+  - FC_FONTATIONS: 1
+  - GDK_BACKEND: wayland
+  - NO_AT_BRIDGE: 1
+  - PGADMIN_INT_PORT: 45983
+  - PGADMIN_INT_KEY: a54d94c9-bfa9-4fa4-8cb3-c97a2c84d9bd
+  - PGADMIN_SERVER_MODE: OFF
+  - PYTHONDONTWRITEBYTECODE: 1
+--------------------------------------------------------
+
+Total spawn time to start the pgAdmin4 server: 0.006 Sec

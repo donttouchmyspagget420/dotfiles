@@ -15,3 +15,7 @@ end
 function eww
     ~/eww/target/release/eww $argv
 end
+
+fish_add_path $HOME/.config/composer/vendor/bin
+
+

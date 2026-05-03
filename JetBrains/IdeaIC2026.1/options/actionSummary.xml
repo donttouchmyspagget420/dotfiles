@@ -1,49 +1,220 @@
 <application>
   <component name="ActionsLocalSummary">
+    <e n="$Delete">
+      <i c="2" l="1776947528972" />
+    </e>
+    <e n="$Paste">
+      <i c="11" l="1777019040836" />
+    </e>
+    <e n="$Undo">
+      <i c="1" l="1776967186455" />
+    </e>
+    <e n="Annotate">
+      <i c="2" l="1776857700127" />
+    </e>
+    <e n="AutoIndentLines">
+      <i c="12" l="1777018694991" />
+    </e>
+    <e n="BuildArtifact">
+      <i c="2" l="1777021126729" />
+    </e>
     <e n="ChangeLaf">
       <i c="1" l="1776418428123" />
+    </e>
+    <e n="CloseProject">
+      <i c="3" l="1776867153335" />
+    </e>
+    <e n="CopyElement">
+      <i c="1" l="1777019045430" />
     </e>
     <e n="EditCustomVmOptions">
       <i c="1" l="1776418819904" />
     </e>
     <e n="EditorBackSpace">
-      <i c="16" l="1776418672223" />
+      <i c="257" l="1777018516508" />
+    </e>
+    <e n="EditorChooseLookupItemReplace">
+      <i c="9" l="1776966998642" />
+    </e>
+    <e n="EditorCopy">
+      <i c="2" l="1776945111169" />
+    </e>
+    <e n="EditorDeleteLine">
+      <i c="1" l="1776857726238" />
+    </e>
+    <e n="EditorDown">
+      <i c="28" l="1776948659729" />
+    </e>
+    <e n="EditorEnter">
+      <i c="31" l="1776967006909" />
+    </e>
+    <e n="EditorEscape">
+      <i c="62" l="1777018463814" />
     </e>
     <e n="EditorPaste">
-      <i c="1" l="1776418371589" />
+      <i c="7" l="1776946181052" />
+    </e>
+    <e n="EditorUp">
+      <i c="23" l="1776948656843" />
+    </e>
+    <e n="ExternalSystem.ProjectRefreshAction">
+      <i c="2" l="1776967019193" />
+    </e>
+    <e n="MakeModule">
+      <i c="1" l="1776857400448" />
+    </e>
+    <e n="MoreRunToolbarActions">
+      <i c="2" l="1776859484396" />
+    </e>
+    <e n="NewClass">
+      <i c="7" l="1777018507257" />
+    </e>
+    <e n="NewProject">
+      <i c="1" l="1776966904236" />
+    </e>
+    <e n="OpenFile">
+      <i c="1" l="1776867093008" />
     </e>
     <e n="PasteMultiple">
       <i c="1" l="1776418849631" />
     </e>
+    <e n="ProblemsView.QuickFixes">
+      <i c="1" l="1776948776904" />
+    </e>
+    <e n="RenameElement">
+      <i c="1" l="1776947460788" />
+    </e>
     <e n="Run">
-      <i c="2" l="1776418877942" />
+      <i c="23" l="1777020873155" />
+    </e>
+    <e n="SaveAll">
+      <i c="6" l="1776947556290" />
     </e>
     <e n="SettingsEntryPoint">
-      <i c="3" l="1776418650944" />
+      <i c="13" l="1776946447048" />
+    </e>
+    <e n="ShowIntentionActions">
+      <i c="1" l="1777017954584" />
+    </e>
+    <e n="ShowProjectStructureSettings">
+      <i c="5" l="1777020919593" />
     </e>
     <e n="ShowSettings">
-      <i c="2" l="1776418652250" />
+      <i c="3" l="1776859493406" />
     </e>
     <e n="WelcomeScreen.CreateNewProject">
-      <i c="1" l="1776418061597" />
+      <i c="5" l="1776948422882" />
+    </e>
+    <e n="WelcomeScreen.OpenProject">
+      <i c="1" l="1776867117322" />
+    </e>
+    <e n="WelcomeScreen.Plugins">
+      <i c="9" l="1776946454563" />
+    </e>
+    <e n="WelcomeScreen.RemoveSelected">
+      <i c="1" l="1776867160775" />
+    </e>
+    <e n="a.a.a.j.J">
+      <i c="1" l="1776944992475" />
+    </e>
+    <e n="a.a.a.j.N">
+      <i c="4" l="1776946378492" />
+    </e>
+    <e n="a.a.a.j.a.a">
+      <i c="5" l="1776946380572" />
+    </e>
+    <e n="a.a.a.j.aF">
+      <i c="4" l="1776946363252" />
+    </e>
+    <e n="a.a.a.j.b.a.a.b">
+      <i c="1" l="1776944966700" />
+    </e>
+    <e n="a.a.a.j.b.b.l">
+      <i c="1" l="1776946193630" />
+    </e>
+    <e n="a.a.a.j.b.c.d">
+      <i c="1" l="1776945639201" />
+    </e>
+    <e n="a.a.a.j.b.c.e">
+      <i c="1" l="1776946190472" />
+    </e>
+    <e n="a.a.a.j.b.c.k">
+      <i c="1" l="1776945668488" />
+    </e>
+    <e n="a.a.a.j.b.c.m">
+      <i c="1" l="1776945420805" />
+    </e>
+    <e n="a.a.a.j.b.c.p">
+      <i c="1" l="1776946382453" />
+    </e>
+    <e n="a.a.a.j.b.h">
+      <i c="1" l="1776946369805" />
+    </e>
+    <e n="a.a.a.j.j">
+      <i c="2" l="1776945411499" />
+    </e>
+    <e n="a.a.a.j.o">
+      <i c="7" l="1776946387814" />
+    </e>
+    <e n="a.a.a.j.y">
+      <i c="3" l="1776945011733" />
+    </e>
+    <e n="com.android.studio.ml.bot.action.NewChatAction">
+      <i c="1" l="1776865724727" />
+    </e>
+    <e n="com.google.tools.intellij.aiplugin.action.LoginAction">
+      <i c="1" l="1776865629999" />
+    </e>
+    <e n="com.intellij.ide.ReopenProjectAction">
+      <i c="3" l="1777017443654" />
     </e>
     <e n="com.intellij.ide.actions.QuickChangeLookAndFeel$LafChangeAction">
       <i c="1" l="1776418466245" />
     </e>
+    <e n="com.intellij.notification.NotificationAction$Simple">
+      <i c="1" l="1776944970095" />
+    </e>
+    <e n="com.intellij.openapi.actionSystem.AnActionWrapper">
+      <i c="210" l="1776968587792" />
+    </e>
+    <e n="com.intellij.openapi.editor.impl.EditorMarkupModelImpl$TrafficLightAction">
+      <i c="9" l="1776967030616" />
+    </e>
     <e n="com.intellij.openapi.fileEditor.impl.tabActions.CloseTab">
-      <i c="1" l="1776418860521" />
+      <i c="3" l="1776947456957" />
+    </e>
+    <e n="com.intellij.openapi.roots.ui.configuration.artifacts.ArtifactsStructureConfigurable$AddArtifactAction">
+      <i c="1" l="1777020727567" />
+    </e>
+    <e n="com.intellij.openapi.ui.MasterDetailsComponent$MyActionGroupWrapper">
+      <i c="1" l="1777020714930" />
     </e>
     <e n="com.intellij.openapi.ui.impl.DialogWrapperPeerImpl$AnCancelAction">
       <i c="1" l="1776418799469" />
     </e>
     <e n="com.intellij.openapi.wm.impl.SquareAnActionButton">
-      <i c="1" l="1776418130396" />
+      <i c="12" l="1777018500495" />
     </e>
     <e n="com.intellij.openapi.wm.impl.customFrameDecorations.header.toolbar.MainMenuButton$ShowMenuAction">
-      <i c="2" l="1776418812079" />
+      <i c="18" l="1777021118025" />
     </e>
     <e n="com.intellij.toolWindow.ShowMoreToolWindowsAction">
       <i c="1" l="1776418417543" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$HideAction">
+      <i c="4" l="1777017969807" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$ShowOptionsAction">
+      <i c="3" l="1777020559580" />
+    </e>
+    <e n="com.intellij.ui.components.BasicOptionButtonUI$ActionDelegate">
+      <i c="3" l="1776946418558" />
+    </e>
+    <e n="com.intellij.ui.dsl.builder.components.SegmentedButtonAction">
+      <i c="1" l="1776948432209" />
+    </e>
+    <e n="com.maddyhome.idea.vim.group.NotificationService$notifyAboutShortcutConflict$2">
+      <i c="2" l="1776859642087" />
     </e>
     <e n="editRunConfigurations">
       <i c="1" l="1776418411376" />

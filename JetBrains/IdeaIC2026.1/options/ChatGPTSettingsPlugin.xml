@@ -1,0 +1,8 @@
+<application>
+  <component name="com.obiscr.chatgpt.settings.OpenAISettingsState">
+    <option name="easyCodeAccessToken" value="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzc2OTQ3MDc1LCJpYXQiOjE3NzY5NDUxMzQsImp0aSI6IjA4ZmJlYTI4OTc1ZDQ0ZWY4ZGMxNzQ0NjBhYzkzZTlmIiwidXNlcl9pZCI6MTAyMTI1MH0.E0YB1FQ-X8bvk30LeLiJT-Ngr6tAvMnxEuvLUU30v_s" />
+    <option name="easyCodeRefreshToken" value="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc3ODE1NTc3NSwiaWF0IjoxNzc2OTQ2MTc1LCJqdGkiOiI0YTgwOGE3MDc4NWI0MzEyODI0OTRmMjg5ZDc0NDQ3ZSIsInVzZXJfaWQiOjEwMjEyNTB9.VFgcyHR5OPLao3c9gM0KtYXXHVVFn7n9v_gmfnhpQ-Y" />
+    <option name="easyCodeUserEmail" value="madi.amangeldiuly@davinci.edu.ar" />
+    <option name="easyCodeHistoryConversationModel" />
+  </component>
+</application>

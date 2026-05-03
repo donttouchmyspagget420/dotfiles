@@ -1,0 +1,7 @@
+<application>
+  <component name="FindUsagesSettings">
+    <option name="customScope" value="File '…/pom.xml'" />
+    <option name="defaultScopeName" value="File '…/pom.xml'" />
+    <option name="SEARCH_SCOPE" value="File '…/pom.xml'" />
+  </component>
+</application>

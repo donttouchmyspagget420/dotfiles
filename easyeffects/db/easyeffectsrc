@@ -1,5 +1,5 @@
 [StreamInputs]
-inputDevice=alsa_input.pci-0000_00_1f.3.pro-input-0
+inputDevice=alsa_input.pci-0000_00_1f.3.analog-stereo
 plugins=rnnoise#0
 useDefaultInputDevice=false
 visiblePage=pluginsPage
@@ -7,7 +7,6 @@ visiblePlugin=rnnoise#0
 
 [StreamOutputs]
 outputDevice=bluez_output.4C_72_74_08_4D_57.1
-useDefaultOutputDevice=false
 
 [Style]
 forceBreezeTheme=false
@@ -16,6 +15,6 @@ forceBreezeTheme=false
 signalType=3
 
 [Window]
-height=1034
+height=1040
 visiblePage=inputPage
-width=954
+width=1920
