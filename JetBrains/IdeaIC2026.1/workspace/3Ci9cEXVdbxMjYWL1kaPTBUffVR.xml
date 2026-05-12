@@ -7,16 +7,37 @@
     </option>
   </component>
   <component name="FileEditorManager">
-    <leaf ideFingerprint="1v6ho395pdq7k" SIDE_TABS_SIZE_LIMIT_KEY="-1" />
+    <leaf ideFingerprint="2aadmlqxnldmw" SIDE_TABS_SIZE_LIMIT_KEY="-1">
+      <file>
+        <entry file="file://$PROJECT_DIR$/Prog_Avanzada_TP.iml" file-id="103283" managing-fs="1776418039514">
+          <provider editor-type-id="text-editor" selected="true" />
+        </entry>
+        <tab>{&quot;tabTitle&quot;:&quot;Prog_Avanzada_TP.iml&quot;,&quot;foregroundColor&quot;:-4473925,&quot;textAttributes&quot;:{&quot;name&quot;:&quot;a&quot;},&quot;icon&quot;:[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,76,10,20,110,111,100,101,115,47,105,100,101,97,77,111,100,117,108,101,46,115,118,103,18,30,101,120,112,117,105,47,102,105,108,101,84,121,112,101,115,47,105,100,101,97,77,111,100,117,108,101,46,115,118,103,26,12,99,111,109,46,105,110,116,101,108,108,105,106,40,-70,-89,-39,-27,7,48,0]}</tab>
+      </file>
+      <file current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/src/Main.java" file-id="103287" managing-fs="1776418039514">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="638">
+              <caret line="29" column="48" selection-start-line="29" selection-start-column="48" selection-end-line="29" selection-end-column="48" />
+            </state>
+          </provider>
+        </entry>
+        <tab>{&quot;tabTitle&quot;:&quot;Main.java&quot;,&quot;foregroundColor&quot;:-4473925,&quot;textAttributes&quot;:{&quot;name&quot;:&quot;a&quot;},&quot;icon&quot;:[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,62,10,15,110,111,100,101,115,47,99,108,97,115,115,46,115,118,103,18,21,101,120,112,117,105,47,110,111,100,101,115,47,99,108,97,115,115,46,115,118,103,26,12,99,111,109,46,105,110,116,101,108,108,105,106,40,-63,-37,-81,-57,4,48,0]}</tab>
+      </file>
+    </leaf>
   </component>
-  <component name="FileTypeUsageLocalSummary">{
-  &quot;data&quot;: {
-    &quot;JAVA&quot;: {
-      &quot;usageCount&quot;: 4,
-      &quot;lastUsed&quot;: 1776865130191
+  <component name="FileTypeUsageLocalSummary"><![CDATA[{
+  "data": {
+    "JAVA": {
+      "usageCount": 6,
+      "lastUsed": 1778232393458
+    },
+    "IDEA_MODULE": {
+      "usageCount": 2,
+      "lastUsed": 1778232393076
     }
   }
-}</component>
+}]]></component>
   <component name="IdeDocumentHistory">{
   &quot;changedPaths&quot;: [
     &quot;/home/dont/Workplace/java/Prog_Avanzada_TP/src/Maqueta.java&quot;,
@@ -32,7 +53,7 @@
   </component>
   <component name="LanguageUsageStatistics">
     <language id="JAVA">
-      <summary usageCount="4" lastUsage="1776865130195" />
+      <summary usageCount="6" lastUsage="1778232393459" />
     </language>
   </component>
   <component name="ProjectRoots">
@@ -48,6 +69,11 @@
             <path>
               <item name="Prog_Avanzada_TP" type="b2602c69:ProjectViewProjectNode" />
               <item name="dir{file:///home/dont/Workplace/java/Prog_Avanzada_TP}" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="Prog_Avanzada_TP" type="b2602c69:ProjectViewProjectNode" />
+              <item name="dir{file:///home/dont/Workplace/java/Prog_Avanzada_TP}" type="462c0819:PsiDirectoryNode" />
+              <item name="dir{file:///home/dont/Workplace/java/Prog_Avanzada_TP/src}" type="462c0819:PsiDirectoryNode" />
             </path>
           </expand>
           <select />
@@ -98,6 +124,15 @@
                 </attributes>
                 <data iconPath="expui/nodes/sourceRoot.svg" iconPlugin="com.intellij" isLeaf="false" text="src" />
                 <item name="dir{file:///home/dont/Workplace/java/Prog_Avanzada_TP/src}" type="462c0819:PsiDirectoryNode" />
+                <presentation>
+                  <attributes>
+                    <map>
+                      <entry key="filePath" value="$PROJECT_DIR$/src/Main.java" />
+                    </map>
+                  </attributes>
+                  <data iconPath="expui/nodes/class.svg" iconPlugin="com.intellij" isLeaf="true" text="Main" />
+                  <item name="Main" type="1a9f42e2:ClassTreeNode" />
+                </presentation>
               </presentation>
               <presentation>
                 <attributes>
@@ -137,9 +172,9 @@
   </component>
   <component name="ToolWindowManager">
     <layoutV2>
-      <window_info content_ui="combo" id="Project" order="0" weight="0.15546875" />
+      <window_info active="true" content_ui="combo" id="Project" order="0" sideWeight="0.50051546" visible="true" weight="0.15546875" />
       <window_info id="Commit" order="1" weight="0.25" />
-      <window_info id="Structure" order="2" side_tool="true" weight="0.25" />
+      <window_info id="Structure" order="2" sideWeight="0.49948454" side_tool="true" weight="0.15546875" />
       <window_info anchor="bottom" id="Version Control" order="0" />
       <window_info anchor="bottom" id="Problems" order="1" />
       <window_info anchor="bottom" id="Problems View" order="2" weight="0.114903845" />
@@ -157,6 +192,7 @@
       <unified_weights bottom="0.114903845" left="0.15546875" right="0.32994792" />
     </layoutV2>
     <recentWindows>
+      <value>Structure</value>
       <value>Project</value>
       <value>StudioBot</value>
       <value>Run</value>
@@ -188,15 +224,18 @@
       <screen x="0" y="0" width="1920" height="1080" />
     </state>
     <state width="1838" height="72" key="GridCell.Tab.0.right/0.0.1920.1080@0.0.1920.1080" timestamp="1776864384525" />
-    <state x="469" y="151" width="982" height="738" key="SettingsEditor" timestamp="1776867054751">
+    <state x="469" y="151" width="982" height="738" key="SettingsEditor" timestamp="1778232377055">
       <screen x="0" y="0" width="1920" height="1080" />
     </state>
-    <state x="469" y="151" width="982" height="738" key="SettingsEditor/0.0.1920.1080@0.0.1920.1080" timestamp="1776867054751" />
+    <state x="469" y="151" width="982" height="738" key="SettingsEditor/0.0.1920.1080@0.0.1920.1080" timestamp="1778232377055" />
   </component>
   <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/Prog_Avanzada_TP.iml">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
     <entry file="file://$PROJECT_DIR$/src/Main.java">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="176">
+        <state relative-caret-position="638">
           <caret line="29" column="48" selection-start-line="29" selection-start-column="48" selection-end-line="29" selection-end-column="48" />
         </state>
       </provider>

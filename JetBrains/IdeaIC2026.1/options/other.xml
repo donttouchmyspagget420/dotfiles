@@ -1,5 +1,16 @@
 <application>
   <component name="FileEditorProviderManager">{}</component>
+  <component name="JdkInstallerHistory">
+    <option name="installedItems">
+      <installed-jdk>
+        <option name="fullText" value="JetBrains Runtime 21.0.10" />
+        <option name="installDir" value="/home/dont/.jdks/jbr-21.0.10" />
+        <option name="sha256" value="b9e8489e4ae1af9dd0517d8fd1cc409d793a58b85e6e5731e2669a2b56a0f4bb" />
+        <option name="url" value="https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk-21.0.10-linux-x64-b1163.110.tar.gz" />
+        <option name="versionText" value="21.0.10" />
+      </installed-jdk>
+    </option>
+  </component>
   <component name="LangManager">
     <option name="languageName" value="JAVA" />
   </component>
@@ -12,33 +23,36 @@
     "AIPLUGIN_VERSION": "1.49.4-253:261",
     "GEMINI_INTELLIJ_INSTALLATION_ID": "badea281-ff8e-407e-a557-3fb0772805f0",
     "InstalledPluginsSearchHistory": "gemini\ngemin\ngemi\ngem\nge",
-    "KEYMAP": "format",
-    "LAST_CALCULATED_COLOR_INDEX_KEY": "6",
+    "KEYMAP": "run\ncopy\nformat",
+    "LAST_CALCULATED_COLOR_INDEX_KEY": "0",
     "MarketplacePluginsSearchHistory": "gemini\ngemin\ngemi\ngem\nge",
     "NEXT_SURVEY_TIMESTAMP": "2026-04-29T13:47:06.261929812Z",
-    "NewProjectWizard.addSampleCodeState": "false",
+    "NewProjectWizard.addSampleCodeState": "true",
     "NewProjectWizard.generateOnboardingTips": "true",
     "NewProjectWizard.gitState": "true",
     "NewProjectWizard.groupIdState": "org.example",
     "PluginConfigurable.selectionTab": "1",
     "RunOnceActivity.TerminalOptionsProvider.TerminalEngineMigration.2026.1": "true",
+    "RunOnceActivity.TerminalOptionsProvider.appTitleMigration.2026.1.1": "true",
     "RunOnceActivity.VFSInitializationConditionsToFusReporter": "true",
     "RunOnceActivity.git.modal.commit.toggle": "true",
     "RunOnceActivity.reset.auto.reparse.settings.to.default": "true",
     "RunOnceActivity.set.chat.model.provider.canary4": "true",
     "STUDIOBOT_MCP_SERVERS_ENABLED": "true",
-    "SettingsSearchHistory": "linux\ncompile",
+    "SettingsSearchHistory": "wayland\nrename variable\nrename\njava\nformat code",
     "WAYLAND_NOTIFICATION_ALREADY_SHOWN": "true",
     "ask.about.ctrl.y.shortcut.v2": "true",
     "build.toolwindow.Build Output.selection.state": "com.intellij.build.BuildTreeConsoleView",
     "build.toolwindow.Sync.selection.state": "com.intellij.build.BuildTreeConsoleView",
+    "build.toolwindow.run.selection.state": "com.intellij.build.BuildTreeConsoleView",
     "com.google.tools.ij.aiplugin.onboarding_session_index": "20260422_0000",
     "com.intellij.ide.projectWizard.generators.JavaNewProjectWizard$Step.selectedStep": "Maven",
     "com.intellij.openapi.roots.ui.configuration.TabbedModuleEditor.selectedEditor": "Sources",
     "defaultJdkConfigured": "true",
+    "evaluation.feedback.enabled": "false",
     "experimental.ui.first.switch": "true",
     "experimental.ui.on.first.startup": "true",
-    "experimental.ui.used.version": "261.22158.277",
+    "experimental.ui.used.version": "261.23567.138",
     "fileTypeChangedCounter": "3",
     "fontSizeToResetConsole": "13.0",
     "fontSizeToResetEditor": "13.0",
@@ -46,14 +60,15 @@
     "got.it.tooltip.Plugins Auto-Update": "1",
     "ide.islands.ab3": "true",
     "ide.islands.new.darcula": "true",
-    "installed.kotlin.plugin.version": "261.22158.277-IJ",
-    "jdk.selected.JAVA_MODULE": "26",
-    "last_opened_file_path": "/home/dont/Workplace/java/lecciones",
+    "installed.kotlin.plugin.version": "261.23567.138-IJ",
+    "jdk.selected.JAVA_MODULE": "21",
+    "last_opened_file_path": "/home/dont/Workplace/java",
     "migrated.non.roamable.values.from.general.settings": "true",
-    "onboarding.generation.number": "2",
+    "onboarding.generation.number": "4",
     "previousColorScheme": "_@user_Darcula",
     "project.wizard.group": "NPW.simple-project.Java",
-    "registry.to.advanced.settings.migration.build": "IC-261.22158.277",
+    "registry.to.advanced.settings.migration.build": "IC-261.23567.138",
+    "settings.code.style.selected.tab.JAVA": "JavaDoc",
     "studio.bot.shown": "true",
     "studio.ml.bot.history.legacySessionRestored": "true",
     "tab_selection_count": "5"
@@ -63,9 +78,9 @@
       "2026-04-22T13:47:05.049963542Z"
     ],
     "file.chooser.recent.files": [
+      "/home/dont/Workplace/java",
       "/home/dont/Workplace/java/aiSlop",
       "/home/dont/Workplace/java/lecciones",
-      "/home/dont/Workplace/java",
       "/home/dont/Workplace/java/avanzada_TP",
       "/home/dont/Workplace/java/lecciones/slop"
     ],

@@ -19,6 +19,42 @@
           <option name="totalTime" value="69125" />
         </DailyData>
       </entry>
+      <entry key="2026-05-06">
+        <DailyData>
+          <option name="count" value="55" />
+          <option name="totalTime" value="75192" />
+        </DailyData>
+      </entry>
+      <entry key="2026-05-07">
+        <DailyData>
+          <option name="count" value="197" />
+          <option name="totalTime" value="246568" />
+        </DailyData>
+      </entry>
+      <entry key="2026-05-08">
+        <DailyData>
+          <option name="count" value="3950" />
+          <option name="totalTime" value="4232637" />
+        </DailyData>
+      </entry>
+      <entry key="2026-05-09">
+        <DailyData>
+          <option name="count" value="4737" />
+          <option name="totalTime" value="5747170" />
+        </DailyData>
+      </entry>
+      <entry key="2026-05-10">
+        <DailyData>
+          <option name="count" value="3732" />
+          <option name="totalTime" value="4033109" />
+        </DailyData>
+      </entry>
+      <entry key="2026-05-11">
+        <DailyData>
+          <option name="count" value="4957" />
+          <option name="totalTime" value="4841128" />
+        </DailyData>
+      </entry>
     </dailyDataMap>
   </component>
 </application>

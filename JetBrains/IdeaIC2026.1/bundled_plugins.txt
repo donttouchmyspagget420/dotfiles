@@ -45,5 +45,4 @@ org.jetbrains.plugins.terminal|Other Tools
 org.jetbrains.plugins.textmate|Languages
 org.jetbrains.plugins.yaml|Languages
 org.toml.lang|Languages
-tanvd.grazi|Languages
 training|null

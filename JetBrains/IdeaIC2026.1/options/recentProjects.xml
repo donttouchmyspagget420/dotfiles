@@ -2,57 +2,57 @@
   <component name="RecentProjectsManager">
     <option name="additionalInfo">
       <map>
-        <entry key="$USER_HOME$/Workplace/java/Prog_Avanzada_TP">
-          <value>
-            <RecentProjectMetaInfo frameTitle="Prog_Avanzada_TP" projectWorkspaceId="3Ci9cEXVdbxMjYWL1kaPTBUffVR">
-              <option name="activationTimestamp" value="1776867094232" />
-              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
-              <option name="build" value="IC-261.22158.277" />
-              <option name="buildTimestamp" value="1775640720000" />
-              <option name="colorInfo">
-                <RecentProjectColorInfo associatedIndex="2" />
-              </option>
-              <frame x="260" y="40" width="1920" height="1040" extendedState="6" />
-              <option name="productionCode" value="IC" />
-              <option name="projectOpenTimestamp" value="1776857601726" />
-            </RecentProjectMetaInfo>
-          </value>
-        </entry>
-        <entry key="$USER_HOME$/Workplace/java/lecciones/baseDeDatos">
-          <value>
-            <RecentProjectMetaInfo frameTitle="baseDeDatos" projectWorkspaceId="3CnNZHlGcYTxOPH6npNlEFwjJKi">
-              <option name="activationTimestamp" value="1777017444490" />
-              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
-              <option name="build" value="IC-261.22158.277" />
-              <option name="buildTimestamp" value="1775640720000" />
-              <option name="colorInfo">
-                <RecentProjectColorInfo associatedIndex="6" />
-              </option>
-              <frame x="260" y="40" width="1920" height="1040" extendedState="6" />
-              <option name="productionCode" value="IC" />
-              <option name="projectOpenTimestamp" value="1776966973050" />
-            </RecentProjectMetaInfo>
-          </value>
-        </entry>
         <entry key="$USER_HOME$/Workplace/java/aiSlop">
           <value>
-            <RecentProjectMetaInfo frameTitle="aiSlop – Main.java" opened="true" projectWorkspaceId="3Cl7koGGpd0dMr9RqwfIvMd8G9G">
-              <option name="activationTimestamp" value="1777406531548" />
+            <RecentProjectMetaInfo frameTitle="aiSlop – Main.java" projectWorkspaceId="3Cl7koGGpd0dMr9RqwfIvMd8G9G">
+              <option name="activationTimestamp" value="1778084110214" />
               <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
               <option name="build" value="IC-261.22158.277" />
               <option name="buildTimestamp" value="1775640720000" />
               <option name="colorInfo">
                 <RecentProjectColorInfo associatedIndex="5" />
               </option>
-              <frame x="260" y="40" width="954" height="1034" extendedState="6" />
+              <frame x="260" y="40" width="1920" height="1040" extendedState="6" />
               <option name="productionCode" value="IC" />
               <option name="projectOpenTimestamp" value="1777017450320" />
             </RecentProjectMetaInfo>
           </value>
         </entry>
+        <entry key="$USER_HOME$/Workplace/java/lecciones/Hash">
+          <value>
+            <RecentProjectMetaInfo frameTitle="Hash – Main.java" projectWorkspaceId="3DPI92hISSbqiwwfl0Pqcil2sTP">
+              <option name="activationTimestamp" value="1778232285394" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="IC-261.22158.277" />
+              <option name="buildTimestamp" value="1775640720000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="8" />
+              </option>
+              <frame x="260" y="40" width="1920" height="1040" extendedState="6" />
+              <option name="productionCode" value="IC" />
+              <option name="projectOpenTimestamp" value="1778177126876" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/Workplace/java/Prog_Avanzada_TP">
+          <value>
+            <RecentProjectMetaInfo frameTitle="Prog_Avanzada_TP" opened="true" projectWorkspaceId="3DR6adRt2BBZ8P1bqqhsLw4MREH">
+              <option name="activationTimestamp" value="1778449542969" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="IC-261.22158.277" />
+              <option name="buildTimestamp" value="1775640720000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="0" />
+              </option>
+              <frame x="260" y="40" width="1920" height="1040" extendedState="6" />
+              <option name="productionCode" value="IC" />
+              <option name="projectOpenTimestamp" value="1778232599905" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
       </map>
     </option>
-    <option name="lastOpenedProject" value="$USER_HOME$/Workplace/java/aiSlop" />
-    <option name="lastProjectLocation" value="$USER_HOME$/Workplace/java/lecciones" />
+    <option name="lastOpenedProject" value="$USER_HOME$/Workplace/java/Prog_Avanzada_TP" />
+    <option name="lastProjectLocation" value="$USER_HOME$/Workplace/java" />
   </component>
 </application>

@@ -217,7 +217,7 @@ hl.bind(mainMod .. "+ RETURN", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. "+ M", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. "+ R", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. "+ B", hl.dsp.exec_cmd(browser))
-hl.bind(mainMod .. "+ ALT, B", hl.dsp.exec_cmd(terminal .. " -e " .. shell .. " -c 'btop; exec fish'"))
+hl.bind(mainMod .. "+ ALT + B", hl.dsp.exec_cmd(terminal .. " -e " .. shell .. " -c 'btop; exec fish'"))
 
 -- Screenshots
 hl.bind("Print", hl.dsp.exec_cmd("hyprshot -m region -o ~/Pictures/screenshots/"))
@@ -231,15 +231,22 @@ for i = 1, 10 do
 	hl.bind(mainMod .. " + ALT + " .. key, hl.dsp.window.move({ workspace = i }))
 end
 
--- Scripts
-hl.bind(mainMod .. "+ L", hl.dsp.workspace.move({ workspace = "e + 1" }))
-hl.bind(mainMod .. "+ H", hl.dsp.workspace.move({ workspace = "e - 1" }))
+hl.bind(mainMod .. " + L", hl.dsp.layout("move +col"))
+hl.bind(mainMod .. " + H", hl.dsp.layout("move -col"))
+hl.bind(mainMod .. " + SHIFT + L", hl.dsp.layout("consume_or_expel next"))
+hl.bind(mainMod .. " + SHIFT + H", hl.dsp.layout("consume_or_expel prev"))
+hl.bind(mainMod .. " + comma", hl.dsp.layout("swapcol l"))
+hl.bind(mainMod .. " + period", hl.dsp.layout("fit active"))
 
-hl.bind(mainMod .. "+ ALT + L", hl.dsp.window.move({ workspace = "e + 1" }))
-hl.bind(mainMod .. "+ ALT + H", hl.dsp.window.move({ workspace = "e - 1" }))
+-- Scripts
+--hl.bind(mainMod .. "+ L", hl.dsp.workspace.move({ monitor = "eDP-1", workspace = "e + 1" }))
+--hl.bind(mainMod .. "+ H", hl.dsp.workspace.move({ monitor = "eDP-1", workspace = "e - 1" }))
+
+--hl.bind(mainMod .. "+ ALT + L", hl.dsp.window.move({ workspace = "e + 1" }))
+--hl.bind(mainMod .. "+ ALT + H", hl.dsp.window.move({ workspace = "e - 1" }))
 
 -- Zoom Reset
-hl.bind(mainMod .. "+ SHIFT + Z", hl.bind("hyprctl -q keyword cursor:zoom_factor 1"))
+hl.bind(mainMod .. " + SHIFT + Z", hl.dsp.exec_cmd("hyprctl -q keyword cursor:zoom_factor 1"))
 
 hl.bind(
 	-- Zoom logic (keeping the shell calls for JQ as requested)
