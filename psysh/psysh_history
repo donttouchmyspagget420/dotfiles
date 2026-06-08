@@ -1,0 +1,8 @@
+\App\Models\Rol::create([])
+\App\Models\Rol::create(['name'=>'admin'])
+\App\Models\Rol::create(['name'=>'admin'])
+\App\Models\Rol::create(['name'=>'admin'])
+\App\Models\Rol::create(['nombre'=>'admin'])
+\App\Models\Rol::create([['nombre' => 'admin'],['nombre' => 'editor']])
+\App\Models\Rol::create([['nombre' => 'admin']])
+\App\Models\Rol::create(['nombre' => 'admin'])

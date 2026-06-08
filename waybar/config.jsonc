@@ -38,8 +38,9 @@
         "off": "󰂲",
         "connected": "󰂱"
         },
-    "on-click": "blueman-manager",
-    "tooltip-format-connected":"{device_enumerate}"
+    "on-click": "bluetooth toggle",
+	  "tooltip-format-connected": "{device_enumerate}",
+    "tooltip-format-enumerate-connected-battery": "{device_alias}\t{device_battery_percentage}%"
   },
   "hyprland/language": {
     "format-en": "English (us)",
