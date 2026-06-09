@@ -19378,31 +19378,26 @@ ZLIB_ERRNO€€  Œ*€ĞG˜ĞG2B-1H‡ĞG5ZLIB_STREAM_ERROR€€  Œ*€àG
 )€$Illuminate\Database\Schema\BlueprintH¸Ğ’¤š	*e3c791ff€ ¤*‹` :/(Illuminate\Database\Migrations\Migration ¤H‹`b" up€ ¤*„€…2
 €H”°b$ down€ ¤*„°…2
 €H”àp@	*8844b7ce€ ¤*¥Ğ‰€H¥ĞbM€$table€€  ¤*¯Ğ¿Ğ2+
-)€$Illuminate\Database\Schema\BlueprintH¹Ğ‘¥™*bce914a€ ¥*‹`À:/(Illuminate\Database\Migrations\Migration ¥H‹`b" up€ ¥*„€…°2
-€H”°b$ down€ ¥*„Ğ…°2
-€H”€p@	*1f37b18a€ ¥*£Ğ‰ H£ĞbM€$table€€  ¥*­Ğ½Ğ2+
-)€$Illuminate\Database\Schema\BlueprintH·Ğ‘¦™*8e8fb38€ ¦*‹`ğ:/(Illuminate\Database\Migrations\Migration ¦H‹`b" up€ ¦*„€…à2
-€H”°b$ down€ ¦*„€…à2
-€H”°p@	*79dba296€ ¦*¨Ğ‰ĞH¨ĞbM€$table€€  ¦*²ĞÂĞ2+
-)€$Illuminate\Database\Schema\BlueprintH¼Ğ’§š	*602c0586€ §*‹`ğ:/(Illuminate\Database\Migrations\Migration §H‹`b" up€ §*„€…à2
-€H”°b$ down€ §*„€…à2
-€H”°p@	*270f3825€ §*¦Ğ‰ĞH¦ĞbM€$table€€  §*°ĞÀĞ2+
+)€$Illuminate\Database\Schema\BlueprintH¹Ğ’¥š	*a94ef0dd€ ¥*‹` :/(Illuminate\Database\Migrations\Migration ¥H‹`b" up€ ¥*„€…2
+€H”°b$ down€ ¥*„°…2
+€H”àp@	*5ec5ec73€ ¥*£Ğ‰€H£ĞbM€$table€€  ¥*­Ğ½Ğ2+
+)€$Illuminate\Database\Schema\BlueprintH·Ğ’¦š	*6f1552c7€ ¦*‹`à:/(Illuminate\Database\Migrations\Migration ¦H‹`b" up€ ¦*„€…Ğ2
+€H”°b$ down€ ¦*„ğ…Ğ2
+€H” p@	*e9bdafa5€ ¦*¨Ğ‰ÀH¨ĞbM€$table€€  ¦*²ĞÂĞ2+
+)€$Illuminate\Database\Schema\BlueprintH¼Ğ’§š	*e832caa0€ §*‹`Ğ:/(Illuminate\Database\Migrations\Migration §H‹`b" up€ §*„€…À2
+€H”°b$ down€ §*„à…À2
+€H”p@	*7c021c23€ §*¦Ğ‰°H¦ĞbM€$table€€  §*°ĞÀĞ2+
 )€$Illuminate\Database\Schema\BlueprintHºĞ’¨š	*f9a05686€ ¨*‹`À:/(Illuminate\Database\Migrations\Migration ¨H‹`b" up€ ¨*„€…°2
 €H”°b$ down€ ¨*„Ğ…°2
 €H”€p@	*1ff99838€ ¨* Ğ‰ H ĞbM€$table€€  ¨*ªĞºĞ2+
-)€$Illuminate\Database\Schema\BlueprintH´Ğ’©š	*46e5e57d€ ©*‹`°:/(Illuminate\Database\Migrations\Migration ©H‹`b" up€ ©*„€… 2
-€H”°b$ down€ ©*„À… 2
-€H”ğp@	*15f8775c€ ©*¤Ğ‰H¤ĞbM€$table€€  ©*®Ğ¾Ğ2+
-)€$Illuminate\Database\Schema\BlueprintH¸Ğ’ªš	*96fc55ad€ ª*‹p°:/(Illuminate\Database\Migrations\Migration ªH‹pb" up€ ª*„… 2
+)€$Illuminate\Database\Schema\BlueprintH´Ğ’ªš	*96fc55ad€ ª*‹p°:/(Illuminate\Database\Migrations\Migration ªH‹pb" up€ ª*„… 2
 €H”Àb$ down€ ª*„À… 2
 €H”ğp@	*e8a8f5f9€ ª*ªà‰HªàbM€$table€€  ª*´àÄà2+
 )€$Illuminate\Database\Schema\BlueprintH¾à’«š	*29f0670a€ «*‹pğ:/(Illuminate\Database\Migrations\Migration «H‹pb" up€ «*„…à2
 €H”Àb$ down€ «*„€…à2
 €H”°p@	*c98f7a5f€ «*ªà‰ĞHªàbM€$table€€  «*´àÄà2+
-)€$Illuminate\Database\Schema\BlueprintH¾àô­'€Database\Seeders  ­*€ › HŠ h ÅDatabase\Seeders\DatabaseSeeder  ­*€°à
-:#Illuminate\Database\Seeder  ­:=4Illuminate\Database\Console\Seeds\WithoutModelEvents  ­H†°b' run€ ­*„ğ…Ğ
-2
-€( H” h h®Á¯ €Tests\Feature ¯*€ ˜ HŠ ™Tests\Feature\ExampleTest ¯*€p :Tests\TestCase ¯H†pbR 2test_the_application_returns_a_successful_response€ ¯*„…2
+)€$Illuminate\Database\Schema\BlueprintH¾àä­#€Database\Seeders ­*€ › HŠ ¹Database\Seeders\DatabaseSeeder ­*€p :!Illuminate\Database\Seeder ­:;4Illuminate\Database\Console\Seeds\WithoutModelEvents ­H†pb# run€ ­*„°…2
+€H”àh®Á¯ €Tests\Feature ¯*€ ˜ HŠ ™Tests\Feature\ExampleTest ¯*€p :Tests\TestCase ¯H†pbR 2test_the_application_returns_a_successful_response€ ¯*„…2
 €H”Àh«°€
 Tests\Unit °*€ • HŠ †Tests\Unit\ExampleTest °*€`ğ:!PHPUnit\Framework\TestCase °H†`b6 test_that_true_is_true€ °*„€…à2
 €H”°hœ±*€Composer\Autoload€  ±*€ÀœÀHŠÀ Composer\Autoload\ClassLoader€  ±*€à HH† bI$includeFile¤  ±*„ÀŸĞ2" €Closure 	$string€H“Ğb3
@@ -114293,69 +114288,70 @@ $€PHPUnit\Event\TestSuite\SkippedH£Ğh.­ñ>F€-PHPUnit\TextUI\Output\Def
 €H”ĞbS€$event€   ù>*›Ğ¹Ğ21
 /€*PHPUnit\Event\Test\PhpunitWarningTriggeredH³Ğh.¡ú>F€-PHPUnit\TextUI\Output\Default\ProgressPrinter€  ú>*€¸HŠÓLPHPUnit\TextUI\Output\Default\ProgressPrinter\TestTriggeredWarningSubscriberˆ 	 ú>*€à:?8PHPUnit\TextUI\Output\Default\ProgressPrinter\Subscriber ú>:4-PHPUnit\Event\Test\WarningTriggeredSubscriber ú>H•°bs notify  ú>*„Ğ…€2
 €H”ĞbL€$event€   ú>*›Ğ²Ğ2*
-(€#PHPUnit\Event\Test\WarningTriggeredH¬Ğh.û>ü>ı>ş>ÿ>€??‚?ƒ?„?…?†?‡?ˆ?‰?Š?‹?Œ?????‘?’?“?”?•?–?—?˜?™?š?›?œ???Ÿ? ?¡?’¬š	*81dc406b€ ¬*‹`°:/(Illuminate\Database\Migrations\Migration ¬H‹`b" up€ ¬*„€… 2
+(€#PHPUnit\Event\Test\WarningTriggeredH¬Ğh.û>ü>ı>ş>ÿ>€??‚?ƒ?„?…?†?‡?ˆ?‰?Š?‹?Œ?????‘?’?“?”?•?–?—?˜?™?š?›?œ???Ÿ? ?¡?’¬š	*8f2ce843€ ¬*‹`°:/(Illuminate\Database\Migrations\Migration ¬H‹`b" up€ ¬*„€… 2
 €H”°b$ down€ ¬*„À… 2
-€H”ğp@	*5510f62d€ ¬*²Ğ‰H²ĞbM€$table€€  ¬*¼ĞÌĞ2+
+€H”ğp@	*c27837b3€ ¬*²Ğ‰H²ĞbM€$table€€  ¬*¼ĞÌĞ2+
 )€$Illuminate\Database\Schema\BlueprintHÆĞ©¢?%€Database\Factories ¢?*€  HŠ ü#Database\Factories\CategoriaFactory€€ ¢?*€pğ:….Illuminate\Database\Eloquent\Factories\Factory ¢?2N€.Illuminate\Database\Eloquent\Factories\Factory€App\Models\CategoriaH† b5 
 definition€ ¢?*„À…à2
 @
-@ H”h¬£?%€Database\Factories £?*€  HŠ ÿ$Database\Factories\ComentarioFactory€€ £?*€à:†.Illuminate\Database\Eloquent\Factories\Factory £?2O€.Illuminate\Database\Eloquent\Factories\Factory€App\Models\ComentarioH†Àb5 
-definition€ £?*„à…Ğ2
+@ H”h«£?%€Database\Factories £?*€  HŠ ş$Database\Factories\ComentarioFactory€€ £?*€pğ:†.Illuminate\Database\Eloquent\Factories\Factory £?2O€.Illuminate\Database\Eloquent\Factories\Factory€App\Models\ComentarioH† b5 
+definition€ £?*„À…à2
 @
-@ H”°h²¤?%€Database\Factories ¤?*€  HŠ …'Database\Factories\ConfigUsuarioFactory€€ ¤?*€à:‰.Illuminate\Database\Eloquent\Factories\Factory ¤?2R€.Illuminate\Database\Eloquent\Factories\Factory€App\Models\ConfigUsuarioH†Àb5 
-definition€ ¤?*„à…Ğ2
+@ H”h²¤?%€Database\Factories ¤?*€  HŠ …'Database\Factories\ConfigUsuarioFactory€€ ¤?*€€À:‰.Illuminate\Database\Eloquent\Factories\Factory ¤?2R€.Illuminate\Database\Eloquent\Factories\Factory€App\Models\ConfigUsuarioH†°b5 
+definition€ ¤?*„Ğ…°2
 @
-@ H”°h§¦?%€Database\Factories ¦?*€  HŠ ú"Database\Factories\EtiquetaFactory€€ ¦?*€pğ:„.Illuminate\Database\Eloquent\Factories\Factory ¦?2M€.Illuminate\Database\Eloquent\Factories\Factory€App\Models\EtiquetaH† b5 
+@ H” h§¦?%€Database\Factories ¦?*€  HŠ ú"Database\Factories\EtiquetaFactory€€ ¦?*€pğ:„.Illuminate\Database\Eloquent\Factories\Factory ¦?2M€.Illuminate\Database\Eloquent\Factories\Factory€App\Models\EtiquetaH† b5 
 definition€ ¦?*„À…à2
 @
-@ H”h¾§?%€Database\Factories §?*€  HŠ ‘-Database\Factories\EtiquetaPublicacionFactory€€ §?*€ :.Illuminate\Database\Eloquent\Factories\Factory §?2X€.Illuminate\Database\Eloquent\Factories\Factory#€App\Models\EtiquetaPublicacionH†Àb5 
-definition€ §?*„à…2
+@ H”h­ª?%€Database\Factories ª?*€  HŠ €%Database\Factories\PublicacionFactory€€ ª?*€p :‡.Illuminate\Database\Eloquent\Factories\Factory ª?2P€.Illuminate\Database\Eloquent\Factories\Factory€App\Models\PublicacionH† b5 
+definition€ ª?*„À…2
 @
-@ H”°h¨¨?%€Database\Factories ¨?*€  HŠ û"Database\Factories\GuardadaFactory€€ ¨?*€ :„.Illuminate\Database\Eloquent\Factories\Factory ¨?2M€.Illuminate\Database\Eloquent\Factories\Factory€App\Models\GuardadaH†Àb5 
-definition€ ¨?*„à…2
+@ H”hÚ¬?%€Database\Factories ¬?*€  HŠ ­!Database\Factories\UsuarioFactory€€ ¬?*€Ğ:ƒ.Illuminate\Database\Eloquent\Factories\Factory ¬?2L€.Illuminate\Database\Eloquent\Factories\Factory€App\Models\UsuarioH†Àb2	$password¢ˆ ¬?*„à¦2
+€€ Hb5 
+definition€ ¬?*„°…À2
 @
-@ H”°h ©?%€Database\Factories ©?*€  HŠ óDatabase\Factories\LikeFactory€€ ©?*€ À:€.Illuminate\Database\Eloquent\Factories\Factory ©?2I€.Illuminate\Database\Eloquent\Factories\Factory€App\Models\LikeH†Ğb5 
-definition€ ©?*„ğ…°2
-@
-@ H”Àh®ª?%€Database\Factories ª?*€  HŠ %Database\Factories\PublicacionFactory€€ ª?*€€Ğ:‡.Illuminate\Database\Eloquent\Factories\Factory ª?2P€.Illuminate\Database\Eloquent\Factories\Factory€App\Models\PublicacionH†°b5 
-definition€ ª?*„Ğ…À2
-@
-@ H” hè¬?)€Database\Factories  ¬?*€  HŠ h ·!Database\Factories\UsuarioFactory€€ ¬?*€€:….Illuminate\Database\Eloquent\Factories\Factory  ¬?2L€.Illuminate\Database\Eloquent\Factories\Factory€App\Models\UsuarioH†Àb6	$password¢ˆ ¬?*„à¦2
-€€ ( Hh b9 
-definition€ ¬?*„°…ğ2
-@
-@ ( H”€h hÔ­?€
-App\Models ­?*€ • HŠ ¯App\Models\Categoria ­?*€p€:)"Illuminate\Database\Eloquent\Model ­?:81Illuminate\Database\Eloquent\Factories\HasFactory ­?H†pb1$table ­?*°£°2 B"categorias"H°b;	$fillable ­?*Ğ¤Ğ2À€0
- nombreHĞb/$timestamps ­?*‹ğğ2BfalseH‹ğhã®?€
-App\Models ®?*€ • HŠ ¾App\Models\Comentario ®?*€€:)"Illuminate\Database\Eloquent\Model ®?:81Illuminate\Database\Eloquent\Factories\HasFactory ®?H†€b2$table ®?*À¤À2 B'comentarios'HÀb³	$fillable ®?*àíà2À€0 	contenido1 fk_autor2 fk_publicacion3 fk_comentario4	 likes5 
-respuestasHàb/$timestamps ®?*‹€€2BfalseH‹€b[ publicacion ®?*„°…à27
-5€0Illuminate\Database\Eloquent\Relations\BelongsToH”°bW usuario ®?*„€…°27
-5€0Illuminate\Database\Eloquent\Relations\BelongsToH”€bZ 
-comentario ®?*„Ğ…€27
-5€0Illuminate\Database\Eloquent\Relations\BelongsToH”ĞhÃ¯?€
+@ H”€h¹­?€
+App\Models ­?*€ • HŠ ”App\Models\Categoria ­?*€€à:)"Illuminate\Database\Eloquent\Model ­?:81Illuminate\Database\Eloquent\Factories\HasFactory ­?H†€b1$table ­?*À£À2 B"categorias"HÀb;	$fillable ­?*à¤à2À€0
+ nombreHàb/$timestamps ­?*‹€€2BfalseH‹€ba publicaciones ­?*„ …Ğ2;
+9€4Illuminate\Database\Eloquent\Relations\BelongsToManyH” h¾®?€
+App\Models ®?*€ • HŠ ™App\Models\Comentario ®?*€ğ:)"Illuminate\Database\Eloquent\Model ®?:81Illuminate\Database\Eloquent\Factories\HasFactory ®?H†b2$table ®?*Ğ¤Ğ2 B'comentarios'HĞb³	$fillable ®?*ğíğ2À€0 	contenido1 fk_autor2 fk_publicacion3 fk_comentario4	 likes5 
+respuestasHğb/$timestamps ®?*‹2BfalseH‹b[ publicacion ®?*„À…ğ27
+5€0Illuminate\Database\Eloquent\Relations\BelongsToH”ÀbW usuario ®?*„…À27
+5€0Illuminate\Database\Eloquent\Relations\BelongsToH”bZ 
+comentario ®?*„à…27
+5€0Illuminate\Database\Eloquent\Relations\BelongsToH”àbY likes ®?*„°…à2;
+9€4Illuminate\Database\Eloquent\Relations\BelongsToManyH”°hÃ¯?€
 App\Models ¯?*€ • HŠ App\Models\ConfigUsuario ¯?*€p€:)"Illuminate\Database\Eloquent\Model ¯?:81Illuminate\Database\Eloquent\Factories\HasFactory ¯?H†pb6$table ¯?*°¨°2 B'config_usuarios'H°b 	$fillable ¯?*ĞåĞ2~|À€0 
 fk_usuario1	 color2 correoPublico3 ubicacionPublico4 telePublicoHĞb/$timestamps ¯?*‹ğğ2BfalseH‹ğhâ°?€
-App\Models °?*€ • HŠ ½App\Models\Configuracion °?*€pà:)"Illuminate\Database\Eloquent\Model °?H†pb6$table °?*¨2 B'configuraciones'Hbù	$fillable °?*°²2ÖÓÀ€0 colorAccentoUsuario1 colorAccentoEditor2 colorAccentoAdmin3 pfpPorDefectoUsuario4 pfpPorDefectoEditor5 pfpPorDefectoAdmin6 removerComentariosEditores7  modificarComentariosUsuarios8 limiteDePublicaciones9 limiteDeComentariosH°b/$timestamps °?*‹ĞĞ2BfalseH‹ĞhÒ±?€
-App\Models ±?*€ • HŠ ­App\Models\Etiqueta ±?*€p€:)"Illuminate\Database\Eloquent\Model ±?:81Illuminate\Database\Eloquent\Factories\HasFactory ±?H†pb0$table ±?*°¢°2 B'etiquetas'H°b;	$fillable ±?*Ğ¤Ğ2À€0
- nombreHĞb/$timestamps ±?*‹ğğ2BfalseH‹ğh‹²?€
-App\Models ²?*€ • HŠ æApp\Models\EtiquetaPublicacion ²?*€p€:)"Illuminate\Database\Eloquent\Model ²?:81Illuminate\Database\Eloquent\Factories\HasFactory ²?H†pb>$table ²?*°°°2 B'etiquetas_publicaciones'H°b[	$fillable ²?*Ğ»Ğ297À€0 fk_publicacion1 fk_etiquetaHĞb/$timestamps ²?*‹ğğ2BfalseH‹ğhï³?€
-App\Models ³?*€ • HŠ ÊApp\Models\Guardada ³?*€p€:)"Illuminate\Database\Eloquent\Model ³?:81Illuminate\Database\Eloquent\Factories\HasFactory ³?H†pb0$table ³?*°¢°2 B'guardadas'H°bX	$fillable ³?*Ğ¸Ğ264À€0 fk_autor1 fk_publicacionHĞb/$timestamps ³?*‹ğğ2BfalseH‹ğh´?€
-App\Models ´?*€ • HŠ ÜApp\Models\Like ´?*€p€:)"Illuminate\Database\Eloquent\Model ´?:81Illuminate\Database\Eloquent\Factories\HasFactory ´?H†pb,$table ´?*°°2 B'likes'H°br	$fillable ´?*ĞÉĞ2PNÀ€0 fk_autor1 fk_publicacion2 fk_comentarioHĞb/$timestamps ´?*‹ğğ2BfalseH‹ğhµ?€
-App\Models µ?*€ • HŠ øApp\Models\Publicacion µ?*€€ğ:)"Illuminate\Database\Eloquent\Model µ?:81Illuminate\Database\Eloquent\Factories\HasFactory µ?H†€b4$table µ?*À¦À2 B'publicaciones'HÀb£	$fillable µ?*àŞà2€~À€0
+App\Models °?*€ • HŠ ½App\Models\Configuracion °?*€pà:)"Illuminate\Database\Eloquent\Model °?H†pb6$table °?*¨2 B'configuraciones'Hbù	$fillable °?*°²2ÖÓÀ€0 colorAccentoUsuario1 colorAccentoEditor2 colorAccentoAdmin3 pfpPorDefectoUsuario4 pfpPorDefectoEditor5 pfpPorDefectoAdmin6 removerComentariosEditores7  modificarComentariosUsuarios8 limiteDePublicaciones9 limiteDeComentariosH°b/$timestamps °?*‹ĞĞ2BfalseH‹Ğh·±?€
+App\Models ±?*€ • HŠ ’App\Models\Etiqueta ±?*€€à:)"Illuminate\Database\Eloquent\Model ±?:81Illuminate\Database\Eloquent\Factories\HasFactory ±?H†€b0$table ±?*À¢À2 B'etiquetas'HÀb;	$fillable ±?*à¤à2À€0
+ nombreHàb/$timestamps ±?*‹€€2BfalseH‹€ba publicaciones ±?*„ …Ğ2;
+9€4Illuminate\Database\Eloquent\Relations\BelongsToManyH” h”µ?€
+App\Models µ?*€ • HŠ ïApp\Models\Publicacion µ?*€À:)"Illuminate\Database\Eloquent\Model µ?:81Illuminate\Database\Eloquent\Factories\HasFactory µ?H†b4$table µ?*Ğ¦Ğ2 B'publicaciones'HĞb£	$fillable µ?*ğŞğ2€~À€0
  imagen1
  titulo2 	contenido3 fk_autor4	 fecha5 
-destacadosHàb/$timestamps µ?*‹€€2BfalseH‹€bW usuario µ?*„°…à27
-5€0Illuminate\Database\Eloquent\Relations\BelongsToH”°h¶?€
+destacadosHğb/$timestamps µ?*‹2BfalseH‹bU autor µ?*„À…ğ27
+5€0Illuminate\Database\Eloquent\Relations\BelongsToH”Àb] 	etiquetas µ?*„…À2;
+9€4Illuminate\Database\Eloquent\Relations\BelongsToManyH”bY likes µ?*„à…2;
+9€4Illuminate\Database\Eloquent\Relations\BelongsToManyH”àb] 	guardadas µ?*„°…à2;
+9€4Illuminate\Database\Eloquent\Relations\BelongsToManyH”°b^ 
+categorias µ?*„€…°2;
+9€4Illuminate\Database\Eloquent\Relations\BelongsToManyH”€h¶?€
 App\Models ¶?*€ • HŠ êApp\Models\Rol ¶?*€pà:)"Illuminate\Database\Eloquent\Model ¶?H†pb,$table ¶?*2 B'roles'Hb;	$fillable ¶?*°¤°2À€0
- nombreH°b/$timestamps ¶?*‹ĞĞ2BfalseH‹Ğh·?€
-App\Models ·?*€ • HŠ éApp\Models\Usuario ·?*€à:)"Illuminate\Database\Eloquent\Model ·?:81Illuminate\Database\Eloquent\Factories\HasFactory ·?H†b/$table ·?*Ğ¡Ğ2 B
-'usuarios'HĞbˆ	$fillable ·?*ğ”ñ2åâÀ€0
+ nombreH°b/$timestamps ¶?*‹ĞĞ2BfalseH‹Ğh¡	·?€
+App\Models ·?*€ • HŠ üApp\Models\Usuario ·?*€ °:)"Illuminate\Database\Eloquent\Model ·?:81Illuminate\Database\Eloquent\Factories\HasFactory ·?H† b/$table ·?*à¡à2 B
+'usuarios'Hàbˆ	$fillable ·?*€”2åâÀ€0
  fk_rol1 pfp2
  nombre3 username4
  correo5 	ubicacion6 	educacion7 
-siguidores8 	siguiendo9 tele10 passwordHğb;$hidden ·?*¤2À€0 passwordHb/$timestamps ·?*‹°°2BfalseH‹°bZ configUsuario ·?*„Ğ…€24
-2€-Illuminate\Database\Eloquent\Relations\HasOneH”ĞbS rol ·?*„ …Ğ27
-5€0Illuminate\Database\Eloquent\Relations\BelongsToH” há¥?€	App\Enums ¥?*€ ” HŠ ½€€App\Enums\ColorAccente ¥?*€@À:&
+siguidores8 	siguiendo9 tele10 passwordH€b;$hidden ·?* ¤ 2À€0 passwordH b/$timestamps ·?*‹ÀÀ2BfalseH‹ÀbZ configUsuario ·?*„à…24
+2€-Illuminate\Database\Eloquent\Relations\HasOneH”àbS rol ·?*„°…à27
+5€0Illuminate\Database\Eloquent\Relations\BelongsToH”°b^ 
+siguidores ·?*„€…°2;
+9€4Illuminate\Database\Eloquent\Relations\BelongsToManyH”€bb likeComentario ·?*„Ğ…€2;
+9€4Illuminate\Database\Eloquent\Relations\BelongsToManyH”Ğbc likePublicacion ·?*„ …Ğ2;
+9€4Illuminate\Database\Eloquent\Relations\BelongsToManyH” bh guardadasPublicacion ·?*„ğ… 2;
+9€4Illuminate\Database\Eloquent\Relations\BelongsToManyH”ğhá¥?€	App\Enums ¥?*€ ” HŠ ½€€App\Enums\ColorAccente ¥?*€@À:&
 BackedEnum ¥?2€
 BackedEnum H…@bK€€AQUA! ¥?*„`—`2'
 €App\Enums\ColorAccente aquaB"aqua"H‰`bK€€AZUL! ¥?*„p—p2'
@@ -114365,9 +114361,27 @@ BackedEnum H…@bK€€AQUA! ¥?*„`—`2'
  blancoB"blanco"H‰bQ€€NEGRO! ¥?*„ ™ 2(
 €App\Enums\ColorAccente	 negroB"negro"H‰ bQ€€VERDE! ¥?*„°™°2(
 €App\Enums\ColorAccente	 verdeB"verde"H‰°h
-É €	App\Enums  *€ ” HŠ h ¡€€App\Enums\Roles *€@:(
-BackedEnum  2€
-BackedEnumH…@bA€€Admin! *„`“`2
-€App\Enums\Roles1( B1H‰`h bB€€Editor! *„p”p2
-€App\Enums\Roles2( B2H‰ph bF€€Usuario! *„€•€2
-€App\Enums\Roles3( B3H‰€h h
+Û€	App\Enums *€ ” HŠ ·€€App\Enums\Roles *€@:&
+BackedEnum 2€
+BackedEnum H…@bG€€Admin! *„`™`2!
+€App\Enums\Roles	 adminB'admin'H‰`bJ€€Editor! *„p›p2"
+€App\Enums\Roles
+ editorB'editor'H‰pbP€€Usuario! *„€€2#
+€App\Enums\Roles usuarioB	'usuario'H‰€h
+’´?š	*b6fd2556€ ´?*‹`°:/(Illuminate\Database\Migrations\Migration ´?H‹`b" up€ ´?*„€… 2
+€H”°b$ down€ ´?*„À… 2
+€H”ğp@	*93c8d250€ ´?*¥Ğ‰H¥ĞbM€$table€€  ´?*¯Ğ¿Ğ2+
+)€$Illuminate\Database\Schema\BlueprintH¹Ğ’²?š	*c1a31201€ ²?*‹`°:/(Illuminate\Database\Migrations\Migration ²?H‹`b" up€ ²?*„€… 2
+€H”°b$ down€ ²?*„À… 2
+€H”ğp@	*a45de479€ ²?*³Ğ‰H³ĞbM€$table€€  ²?*½ĞÍĞ2+
+)€$Illuminate\Database\Schema\BlueprintHÇĞ’©š	*903341f3€ ©*‹`°:/(Illuminate\Database\Migrations\Migration ©H‹`b" up€ ©*„€… 2
+€H”°b$ down€ ©*„À… 2
+€H”ğp@	*258386e6€ ©*¤Ğ‰H¤ĞbM€$table€€  ©*®Ğ¾Ğ2+
+)€$Illuminate\Database\Schema\BlueprintH¸Ğ§©?#€Database\Seeders ©?*€ › HŠ } Database\Seeders\CategoriaSeeder ©?*€p€:!Illuminate\Database\Seeder ©?H†pb# run€ ©?*„…ğ2
+€H”Àh«¨?#€Database\Seeders ¨?*€ › HŠ €!Database\Seeders\ComentarioSeeder ¨?*€Ğ:!Illuminate\Database\Seeder ¨?H†b# run€ ¨?*„°…À2
+€H”àh®§?#€Database\Seeders §?*€ › HŠ ƒ$Database\Seeders\ConfiguracionSeeder §?*€€À:!Illuminate\Database\Seeder §?H†€b# run€ §?*„ …°2
+€H”Ğh¦¢#€Database\Seeders ¢*€ › HŠ |Database\Seeders\EtiquetaSeeder ¢*€p€:!Illuminate\Database\Seeder ¢H†pb# run€ ¢*„…ğ2
+€H”Àh¸«?'€Database\Seeders  «?*€ › HŠ h ‰"Database\Seeders\PublicacionSeeder  «?*€ÀÀ:#Illuminate\Database\Seeder  «?H†Àb' run€ «?*„à…°2
+€( H”h h£¸?#€Database\Seeders ¸?*€ › HŠ yDatabase\Seeders\RolSeeder ¸?*€€°:!Illuminate\Database\Seeder ¸?H†€b# run€ ¸?*„ … 2
+€H”Ğh´¹?'€Database\Seeders  ¹?*€ › HŠ h …Database\Seeders\UsuarioSeeder  ¹?*€ :#Illuminate\Database\Seeder  ¹?H† b' run€ ¹?*„À…€2
+€( H”ğh h

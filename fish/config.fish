@@ -15,6 +15,9 @@ end
 function eww
     ~/eww/target/release/eww $argv
 end
+function xampp
+  sudo /opt/lampp/xampp $argv
+end
 
 fish_add_path $HOME/.config/composer/vendor/bin
 
