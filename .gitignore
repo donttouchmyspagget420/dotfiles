@@ -1,4 +1,11 @@
 *
+!dunst/
+!fish/
+!ghostty/
+!hypr/
+!waybar/
+!yazi/
+!nvim/
 !.gitignore
 !dunst/**
 !fish/**
