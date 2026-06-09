@@ -1,9 +1,9 @@
 *
 !.gitignore
-!dunst/**/
-!fish/**/
-!ghostty/**/
-!hypr/**/
-!waybar/**/
-!yazi/**/
-!nvim/**/
+!dunst/**
+!fish/**
+!ghostty/**
+!hypr/**
+!waybar/**
+!yazi/**
+!nvim/**
