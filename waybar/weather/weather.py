@@ -1,8 +1,19 @@
 import requests
+import os
 
-city_name = "Astana"
+conf = dict()
 
-api_key = '5c820c8ac114850fd437e4e7c1e5d50c'
+if os.path.exists(".env"):
+    with open(".env", "r") as f:
+        for ln in f:
+            ln = ln.strip()
+            if ln and not ln.startswith("#"):
+                k,v = ln.split("=",1)
+                conf.update({k:v});
+
+city_name = conf.get("CITY_NAME")
+api_key = conf.get("API_KEY")
+
 url = f'https://api.openweathermap.org/data/2.5/weather?q={city_name}&appid={api_key}'
 response = requests.get(url)
 data = response.json()
